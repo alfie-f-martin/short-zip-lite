@@ -1,0 +1,7 @@
+# local ignores - alfie-f-martin
+__pycache__/
+.venv/
+*.pyc
+*.swo
+*.log
+build/
