@@ -1,0 +1,1 @@
+Small automation helper for url lists on Linux or macOS.
